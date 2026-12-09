@@ -1,3 +1,3 @@
-[
+[ { "id": "2", "date": "20261209", "title": "두번째 공지", "body": "공지 기능 테스트중입니다.", "important": true }
   { "id": "1", "date": "20261209", "title": "첫 공지", "body": "Mcrew2 베타를 사용해 주셔서 감사합니다.", "important": true }
 ]
